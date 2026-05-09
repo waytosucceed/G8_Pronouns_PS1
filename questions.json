@@ -1,0 +1,207 @@
+{
+  "heading": "G8_Pronouns (MCQs)",
+  "topics": [
+    {
+      "heading": "Pronouns",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": [
+      " <b>\"Anne told Marilla, 'I've never belonged to anybody—not really. But the orphanage was the only home I ever had. And it wasn’t mine, you know. It was somebody else’s.' \"</b><br> In the sentence, \"It wasn’t mine, you know,\" what is the antecedent of the possessive pronoun \"mine\"?"
+    ],
+    "options": [
+      { "text": "Anne" },
+      { "text": "Orphanage" },
+      { "text": "Home" },
+      { "text": "Somebody else" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      " Which of the following sentences uses a possessive pronoun <b>incorrectly</b>?"
+    ],
+    "options": [
+      { "text": "The cat groomed its fur." },
+      { "text": "Those books are theirs." },
+      { "text": "Hers is the red dress." },
+      { "text": "My's favorite color is green." }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      " Identify the sentence that contains both a subject pronoun and an object pronoun."
+    ],
+    "options": [
+      { "text": "They went to the store." },
+      { "text": "She gave him the book." },
+      { "text": "The dog chased its tail." },
+      { "text": "We enjoyed the movie." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      " <b>\"The children's books were left outside. They were damaged by the rain.\"</b> <br>What is the antecedent of the subject pronoun \"They\" in the second sentence?"
+    ],
+    "options": [
+      { "text": "Rain" },
+      { "text": "Outside" },
+      { "text": "Children's" },
+      { "text": "Books" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      " In the sentence, \"the decision is yours,\" what is the antecedent of the possessive pronoun \"yours\"?"
+    ],
+    "options": [
+      { "text": "Marilla" },
+      { "text": "Anne" },
+      { "text": "Store" },
+      { "text": "Decision" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      " Which of the following sentences uses a possessive pronoun <b>incorrectly</b>?"
+    ],
+    "options": [
+      { "text": "The dog wagged its tail." },
+      { "text": "The Smiths invited ours for dinner." },
+      { "text": "His is the blue car." },
+      { "text": "Theirs is a beautiful garden." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      " Identify the sentence that contains both a subject pronoun and an object pronoun."
+    ],
+    "options": [
+      { "text": "We saw them at the park." },
+      { "text": "He fixed the bicycle." },
+      { "text": "The cat chased the mouse." },
+      { "text": "They are going to the beach." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      " \"The teacher gave the students their assignments. They were due next week.\"<br> What is the antecedent of the subject pronoun \"They\" in the second sentence?"
+    ],
+    "options": [
+      { "text": "Teacher" },
+      { "text": "Students" },
+      { "text": "Assignments" },
+      { "text": "Week" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      " <b>Everyone agreed that the pie was delicious.</b><br> Identify the type of pronoun used in the sentence."
+    ],
+    "options": [
+      { "text": "Personal pronoun" },
+      { "text": "Possessive pronoun" },
+      { "text": "Indefinite pronoun" },
+      { "text": "Demonstrative pronoun" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      " Which sentence demonstrates the correct use of both a subject and an object personal pronoun?"
+    ],
+    "options": [
+      { "text": "She walked to the park." },
+      { "text": "They gave the flowers to her." },
+      { "text": "The dog chased its tail." },
+      { "text": "I saw the rainbow." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      " <b>\"The children's laughter filled the room, and their joy was contagious.\"</b><br> In the second part of the sentence, \"their joy,\" what does the possessive pronoun \"their\" refer to?"
+    ],
+    "options": [
+      { "text": "Room" },
+      { "text": "Laughter" },
+      { "text": "Children" },
+      { "text": "Contagious" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      " <b>\"Anne was often lost in her thoughts, and as for those daydreams, the world was theirs.\"</b><br> Which word in the sentence acts as a possessive pronoun, and what does it indicate?"
+    ],
+    "options": [
+      { "text": "\"Her,\" indicating Anne's thoughts." },
+      { "text": "\"Those,\" indicating the daydreams." },
+      { "text": "\"Theirs,\" indicating the daydreams' world." },
+      { "text": "None" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      " <b>\"If anyone had told Anne she would find a home, she wouldn't have believed them.\"</b><br> In this sentence, identify the indefinite pronoun and explain its role."
+    ],
+    "options": [
+      { "text": "\"She,\" referring to Anne." },
+      { "text": "\"Anyone,\" referring to an unspecified person." },
+      { "text": "\"Them,\" referring to the tellers." },
+      { "text": "\"Home,\" referring to a place." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      " <b>\"Because the rainy weather ruined the outdoor plans, the decision to stay inside was theirs.\"</b><br>Which word in the sentence is a possessive pronoun?"
+    ],
+    "options": [
+      { "text": "Because" },
+      { "text": "Ruined" },
+      { "text": "Inside" },
+      { "text": "Theirs" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      " <b>\"Anne and Marilla talked, but neither understood the other completely at first.\"</b> <br>Identify the type of pronoun used in \"neither\" and explain its function."
+    ],
+    "options": [
+      { "text": "Personal pronoun, referring to Anne." },
+      { "text": "Possessive pronoun, showing ownership of understanding." },
+      { "text": "Indefinite pronoun, referring to an unspecified person." },
+      { "text": "Demonstrative pronoun, pointing to the conversation." }
+    ],
+    "answer": 2
+  }
+]
+
+
+    }
+  ]
+}
